@@ -1,0 +1,1 @@
+{"levelname": "INFO", "asctime": "2026-12-01T22:59:53.001Z", "name": "processing", "message": "Publishing collection version.", "lineno": 90, "pathname": "/single-cell-data-portal/backend/layers/processing/publish_revisions.py", "collection_version_id": "348ed165-e718-45ec-bf8f-6dbfac297ef7"}

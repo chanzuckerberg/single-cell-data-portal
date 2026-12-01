@@ -1,0 +1,1 @@
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': fb19fe15-5e46-4f71-886f-50f1b33ef5cd, 'manifest': IngestionManifest(anndata=HttpUrl('https://dataset_assets_domain/d1c8191a-c998-41a5-a057-895be19d8830.h5ad'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}

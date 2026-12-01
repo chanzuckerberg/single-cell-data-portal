@@ -1,0 +1,8 @@
+INFO     processing:process_logic.py:49 Updating processing status
+INFO     processing:process_validate_atac.py:66 Uploaded [b12c1617-23e5-4aa2-b90a-392ffc392b6a/atac_fragment] to s3://datasets/f37b769b-4f29-492e-abe7-2a9321ab4fe0-fragment.tsv.bgz
+INFO     processing:process_validate_atac.py:70 Updated database with atac_fragment.
+INFO     processing:process_logic.py:49 Updating processing status
+INFO     processing:process_validate_atac.py:66 Uploaded [b12c1617-23e5-4aa2-b90a-392ffc392b6a/atac_index] to s3://datasets/f37b769b-4f29-492e-abe7-2a9321ab4fe0-fragment.tsv.bgz.tbi
+INFO     processing:process_validate_atac.py:70 Updated database with atac_index.
+INFO     processing:process_logic.py:49 Updating processing status
+INFO     processing:process_validate_atac.py:227 Processing completed successfully

@@ -1,0 +1,11 @@
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:05,  1.68s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.37chrom/s]
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:05,  1.68s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.28chrom/s]
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:05,  1.67s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.30chrom/s]
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:05,  1.71s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.34chrom/s]
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:05,  1.67s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.40chrom/s]
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:04,  1.64s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.37chrom/s]
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:04,  1.66s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.40chrom/s]
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:04,  1.66s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.39chrom/s]
+Processing chromosomes:   0%|          | 0/4 [00:00<?, ?chrom/s]Processing chromosomes:  25%|██▌       | 1/4 [00:01<00:05,  1.68s/chrom]Processing chromosomes: 100%|██████████| 4/4 [00:01<00:00,  2.37chrom/s]
+Processing chromosomes:   0%|          | 0/3 [00:00<?, ?chrom/s]Processing chromosomes:  33%|███▎      | 1/3 [00:01<00:02,  1.39s/chrom]Processing chromosomes:  67%|██████▋   | 2/3 [00:01<00:00,  1.47chrom/s]Processing chromosomes: 100%|██████████| 3/3 [00:01<00:00,  1.91chrom/s]
+Writing chunks to TileDB: 0it [00:00, ?it/s]Writing chunks to TileDB: 1it [00:00, 1534.69it/s]

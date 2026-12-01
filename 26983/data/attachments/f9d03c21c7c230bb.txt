@@ -1,0 +1,1 @@
+Processing chromosomes:   0%|          | 0/3 [00:00<?, ?chrom/s]Processing chromosomes:  33%|███▎      | 1/3 [00:01<00:02,  1.34s/chrom]Processing chromosomes:  67%|██████▋   | 2/3 [00:01<00:00,  1.55chrom/s]Processing chromosomes: 100%|██████████| 3/3 [00:01<00:00,  1.99chrom/s]

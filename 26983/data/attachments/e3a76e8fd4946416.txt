@@ -1,0 +1,2 @@
+INFO     backend.layers.business.business:business.py:1137 {'message': 'Deleting dataset versions', 'dataset_version_ids': ['159228a3-43df-45ee-a826-ced3b89e5abf']}
+INFO     backend.layers.business.business:business.py:1162 {'message': 'Deleting dataset version artifacts', 'artifacts_to_delete': ['53853454-401a-47ef-ae5d-a32d38be4947', '40ee32e9-7aa8-461b-abae-3de09a03b83c', 'e3d8ba88-da52-4c9a-a01b-09789fd2ca0a', 'c81b9cf8-4d0b-414b-b21f-d4bd3ee9fd64', '6ad2af48-5043-4e01-a4cc-dc2964d13ac3', '48e3a681-3286-4b8c-b960-d34ab593ece3']}

@@ -1,0 +1,6 @@
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/dp/v1/collections/fd3c80a0-13c6-41aa-8f2d-04efeb3ac181/upload-links', 'method': 'POST', 'content_length': 31}}
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': fd3c80a0-13c6-41aa-8f2d-04efeb3ac181, 'manifest': IngestionManifest(anndata=HttpUrl('https://test_url.com/'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 400, 'content_length': 122, 'response_time': 0.0013821125030517578}}
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/dp/v1/collections/fd3c80a0-13c6-41aa-8f2d-04efeb3ac181/upload-links', 'method': 'POST', 'content_length': 66}}
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': fd3c80a0-13c6-41aa-8f2d-04efeb3ac181, 'manifest': IngestionManifest(anndata=HttpUrl('https://www.dropbox.com/s/12345678901234/test.h5ad?dl=0'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 400, 'content_length': 133, 'response_time': 0.0010182857513427734}}
