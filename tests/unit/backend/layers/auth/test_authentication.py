@@ -7,11 +7,12 @@ from unittest.mock import patch
 from urllib.parse import parse_qs, urlparse
 
 import requests
-from flask import Flask
+from flask import Flask, g
 from joserfc import jwt
 from joserfc.jwk import RSAKey
 
 from backend.common.corpora_config import CorporaAuthConfig
+from backend.common.server.request_id import generate_request_id
 from backend.common.utils.http_exceptions import UnauthorizedError
 from backend.portal.api.app.v1 import authentication
 
@@ -54,6 +55,8 @@ class TestOAuthFlow(unittest.TestCase):
 
         self.app = Flask(__name__)
         self.app.config.update(SECRET_KEY="test-secret", TESTING=True)
+        # Mirror the real app: its logging config installs a RequestIdFilter that reads g.request_id.
+        self.app.before_request(lambda: setattr(g, "request_id", generate_request_id()))
         self.app.add_url_rule("/login", view_func=authentication.login)
         self.app.add_url_rule("/callback", view_func=authentication.oauth2_callback)
         self.app.add_url_rule("/logout", view_func=authentication.logout)
