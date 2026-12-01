@@ -1,9 +1,8 @@
 import logging
-import multiprocessing
 import os
 import tempfile
 from collections import defaultdict
-from multiprocessing import cpu_count
+from multiprocessing import Pool, cpu_count
 from typing import Dict, Optional, Set, Tuple
 
 import boto3
@@ -397,9 +396,7 @@ class ATACDataProcessor:
             for chrom_str in chrom_map
         ]
 
-        # Use "spawn" rather than the Linux default "fork": forking a process that has background threads (from
-        # tiledb, numba, boto3, etc.) can copy a held lock into the child and deadlock it.
-        with multiprocessing.get_context("spawn").Pool(processes=num_processes) as pool:
+        with Pool(processes=num_processes) as pool:
             results = list(
                 tqdm(
                     pool.imap(self._process_chromosome_worker, chrom_args),
