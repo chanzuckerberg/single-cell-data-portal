@@ -7,8 +7,7 @@ from typing import Optional
 from urllib.parse import urlencode
 
 import requests
-from authlib.integrations.flask_client import OAuth
-from authlib.integrations.flask_client.remote_app import FlaskRemoteApp
+from authlib.integrations.flask_client import FlaskOAuth2App, OAuth
 from flask import Response, after_this_request, current_app, g, jsonify, make_response, redirect, request, session
 
 from backend.common.authorizer import assert_authorized_token, get_userinfo_from_auth0
@@ -20,7 +19,7 @@ from backend.common.utils.http_exceptions import ExpiredCredentialsError, Unauth
 oauth_client = None
 
 
-def get_oauth_client(config: CorporaAuthConfig) -> FlaskRemoteApp:
+def get_oauth_client(config: CorporaAuthConfig) -> FlaskOAuth2App:
     """Create an oauth client on the first invocation, then return oauth client for subsequent calls.
 
     :param config:  An object containing the auth configuration.
@@ -48,6 +47,9 @@ def get_oauth_client(config: CorporaAuthConfig) -> FlaskRemoteApp:
         refresh_token_url=config.api_token_url,
         access_token_url=config.api_token_url,
         authorize_url=config.api_authorize_url,
+        # Because the "openid" scope is requested, authlib validates the id_token returned by the token endpoint
+        # (signature, issuer, audience, nonce). The OIDC discovery document provides the jwks_uri it needs.
+        server_metadata_url=f"{config.internal_url.rstrip('/')}/.well-known/openid-configuration",
         client_kwargs={"scope": "openid profile email offline_access write:collections"},
         authorize_params={"audience": config.api_audience},
     )
@@ -91,6 +93,9 @@ def oauth2_callback() -> Response:
     client = get_oauth_client(config)
     try:
         token = client.authorize_access_token()
+        # authlib adds the decoded id_token claims as "userinfo". Drop them so the cookie keeps its original shape
+        # and stays under browser cookie size limits; user info is fetched from the userinfo endpoint when needed.
+        token.pop("userinfo", None)
         # write the cookie
         save_token(config.cookie_name, token)
     except Exception as e:
