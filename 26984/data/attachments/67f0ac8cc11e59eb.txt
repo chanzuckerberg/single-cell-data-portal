@@ -1,0 +1,1 @@
+{"levelname": "ERROR", "asctime": "2026-12-01T23:23:18.001Z", "name": "root", "message": "DEPLOYMENT_STAGE test", "lineno": 29, "pathname": "/single-cell-data-portal/backend/portal/api/app/v1/authentication.py", "request_id": "9eed8f6c-e314-4a78-b71a-4abe9afe8bc9"}

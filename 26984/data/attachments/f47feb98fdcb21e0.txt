@@ -1,0 +1,4 @@
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/curation/v1/collections/0922bce1-bfcf-42e6-8e89-5d61c67a59b3', 'method': 'PATCH', 'content_length': 167}}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 200, 'content_length': 349, 'response_time': 0.0016262531280517578}}
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/curation/v1/collections/0922bce1-bfcf-42e6-8e89-5d61c67a59b3', 'method': 'GET', 'content_length': None}}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 200, 'content_length': 856, 'response_time': 0.001194000244140625}}

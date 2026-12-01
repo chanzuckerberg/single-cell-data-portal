@@ -1,0 +1,8 @@
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': 6b41b47f-3d5e-4b96-83aa-6d8a1ede1463, 'manifest': IngestionManifest(anndata=HttpUrl('http://fake.url/'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}
+INFO     processing:process_logic.py:121 Converting local.h5ad
+INFO     processing:process_logic.py:49 Updating processing status
+INFO     processing:process_logic.py:49 Updating processing status
+INFO     processing:process_logic.py:127 Finished converting <MagicMock name='make_cxg' id='139972689569744'> in 0:00:00.000424
+INFO     processing:process_logic.py:49 Updating processing status
+INFO     processing:process_cxg.py:157 Updating database with cxg artifact for dataset 244a932a-af75-4c2c-80eb-2d0aa2916860. s3_uri is s3://fake_cxg_bucket/244a932a-af75-4c2c-80eb-2d0aa2916860.cxg/
+INFO     processing:process_logic.py:49 Updating processing status

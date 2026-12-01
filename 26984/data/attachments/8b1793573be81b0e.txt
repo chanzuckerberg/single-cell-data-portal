@@ -1,0 +1,1 @@
+{"levelname": "INFO", "asctime": "2026-12-01T23:22:14.001Z", "name": "root", "message": "create /single-cell-data-portal/tests/unit/backend/fixtures/e92e533c-371b-41e7-8ec6-f9e6335af289/awesome_zero_matrix_78affc13-18d0-48df-b90c-22bd32e1ac1e", "lineno": 183, "pathname": "/single-cell-data-portal/backend/layers/processing/utils/cxg_generation_utils.py"}

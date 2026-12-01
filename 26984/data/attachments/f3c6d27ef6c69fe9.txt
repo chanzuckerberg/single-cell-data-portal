@@ -1,0 +1,2 @@
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': fe8c53c9-3bb1-4dd5-bab7-9326f41fe404, 'manifest': IngestionManifest(anndata=HttpUrl('http://fake.url/'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}
+INFO     processing:dataset_metadata_update.py:236 Dataset 63bbf4ec-c04f-41bd-84f2-b66382e06ea9 is not successfully processed. Skipping metadata update.
