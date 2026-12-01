@@ -82,7 +82,7 @@ class ProcessingTest(BaseProcessingTest):
         )
         self.schema_validator.check_anndata_requires_fragment.return_value = False
         pm = ProcessMain(self.business_logic, self.uri_provider, self.s3_provider, self.schema_validator)
-        pm.download_from_source_uri = lambda x, y: y
+        pm.process_validate_h5ad.download_from_source_uri = lambda source_uri, local_path: local_path
 
         for step_name in ["validate_anndata", "validate_atac", "add_labels", "cxg"]:
             assert pm.process(
