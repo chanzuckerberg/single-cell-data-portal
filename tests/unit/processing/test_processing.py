@@ -82,7 +82,9 @@ class ProcessingTest(BaseProcessingTest):
         )
         self.schema_validator.check_anndata_requires_fragment.return_value = False
         pm = ProcessMain(self.business_logic, self.uri_provider, self.s3_provider, self.schema_validator)
-        pm.process_validate_h5ad.download_from_source_uri = lambda source_uri, local_path: local_path
+        # Each step downloads from the source URI itself; mock them so the test doesn't hit Dropbox.
+        for step in (pm.process_validate_h5ad, pm.process_validate_atac_seq):
+            step.download_from_source_uri = lambda source_uri, local_path: local_path
 
         for step_name in ["validate_anndata", "validate_atac", "add_labels", "cxg"]:
             assert pm.process(
