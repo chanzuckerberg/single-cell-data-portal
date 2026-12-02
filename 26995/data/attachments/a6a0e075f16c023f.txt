@@ -1,0 +1,3 @@
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': ea739b02-077a-421d-a317-4ccd06b40244, 'manifest': IngestionManifest(anndata=HttpUrl('http://fake.url/'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': ea739b02-077a-421d-a317-4ccd06b40244, 'manifest': IngestionManifest(anndata=HttpUrl('http://fake.url/'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': e859f8c3-d548-4661-a7aa-88460713b2a0}
+ERROR    processing:dataset_metadata_update.py:257 Cannot find raw H5AD artifact uri for e859f8c3-d548-4661-a7aa-88460713b2a0.

@@ -1,0 +1,2 @@
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/curation/v1/collections/60186172-c292-47de-82d1-e20c69eaca6b', 'method': 'PATCH', 'content_length': 20}}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 200, 'content_length': 205, 'response_time': 0.0015513896942138672}}

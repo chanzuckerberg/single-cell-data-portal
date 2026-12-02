@@ -1,0 +1,5 @@
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': df48a714-a214-49f1-b265-698d8efa3799, 'manifest': IngestionManifest(anndata=HttpUrl('http://fake.url/'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/curation/v1/collections/09ce89ce-538d-4782-9c6a-310208583932/datasets/0e162387-5856-451e-9bf6-a1b50fb9a5ef', 'method': 'PUT', 'content_length': 67}}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 403, 'content_length': 132, 'response_time': 0.0017497539520263672}}
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/curation/v1/collections/09ce89ce-538d-4782-9c6a-310208583932/datasets/0d227e36-bf55-4765-b0b1-e27456b95a07', 'method': 'PUT', 'content_length': 67}}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 403, 'content_length': 132, 'response_time': 0.0017440319061279297}}

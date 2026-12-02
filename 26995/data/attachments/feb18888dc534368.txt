@@ -1,0 +1,1 @@
+INFO     backend.layers.business.business:business.py:1618 {'message': 'Restoring previous collection version', 'collection_id': '81c45001-1df4-43b8-af5d-9f14554a7e20', 'replace_version_id': 'b801210f-c47f-4ef3-92a9-77a71d45756c', 'restored_version_id': '31d27f47-cd8b-4f6c-a0ca-927713bcbccc'}

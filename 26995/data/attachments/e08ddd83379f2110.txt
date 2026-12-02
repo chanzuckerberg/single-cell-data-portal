@@ -1,0 +1,2 @@
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/dp/v1/collections/457a750b-5a72-4b16-b6da-a2da1be23578', 'method': 'PUT', 'content_length': 17}}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 200, 'content_length': 415, 'response_time': 0.0014607906341552734}}

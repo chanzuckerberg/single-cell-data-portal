@@ -1,0 +1,4 @@
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': 4626728b-26b2-4e79-a6c9-ffaad273a113, 'manifest': IngestionManifest(anndata=HttpUrl('http://fake.url/'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}
+INFO     processing:process.py:109 Processing dataset version f383ab4a-da69-4522-88ce-c71c80a660ab
+INFO     processing:process.py:139 Skipping CXG remaster for pre-analysis dataset f383ab4a-da69-4522-88ce-c71c80a660ab
+INFO     processing:process_logic.py:49 Updating processing status

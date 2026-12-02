@@ -1,0 +1,2 @@
+{"levelname": "INFO", "asctime": "2026-12-02T19:52:47.002Z", "name": "root", "message": "Reading in AnnData dataset: 11dd638c-2b11-436e-9e03-99d810f36c38.h5ad", "lineno": 355, "pathname": "/single-cell-data-portal/backend/layers/processing/h5ad_data_file.py"}
+{"levelname": "INFO", "asctime": "2026-12-02T19:52:47.002Z", "name": "root", "message": "Completed reading in AnnData dataset!", "lineno": 357, "pathname": "/single-cell-data-portal/backend/layers/processing/h5ad_data_file.py"}

@@ -1,0 +1,3 @@
+INFO     processing:process_logic.py:49 Updating processing status
+INFO     processing:process_validate_atac.py:66 Uploaded [e561532c-8ea7-4221-8db3-b89d18259ed0/atac_fragment] to s3://datasets/061c96c8-7379-4fae-9533-23366e0222bf-fragment.tsv.bgz
+INFO     processing:process_validate_atac.py:70 Updated database with atac_fragment.
