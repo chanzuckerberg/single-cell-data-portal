@@ -24,7 +24,8 @@ RUN mkdir -p src/components/common/Filter/descendant_mappings
 
 COPY Makefile ./
 COPY package*.json ./
-RUN npm ci --verbose --no-optional && npm cache clean --force
+# Optional deps carry sharp's prebuilt libvips binaries; next/image needs them.
+RUN npm ci --verbose && npm cache clean --force
 
 ENV PATH /opt/node_app/node_modules/.bin:$PATH
 
