@@ -1,0 +1,1 @@
+{"levelname": "INFO", "asctime": "2026-12-02T00:36:51.002Z", "name": "processing", "message": "Updating processing status", "lineno": 49, "pathname": "/single-cell-data-portal/backend/layers/processing/process_logic.py", "validation_message": null, "status_key": "validation", "status_value": "INVALID", "dataset_version_id": "43a8cdd0-13f0-4ab7-9dc8-7ff2c664beac"}

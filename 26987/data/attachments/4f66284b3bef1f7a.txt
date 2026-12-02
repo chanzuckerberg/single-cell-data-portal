@@ -1,0 +1,4 @@
+INFO     backend.layers.business.business:business.py:1582 {'message': 'Restoring previous dataset version', 'dataset_id': '5c12b6b0-6185-42f3-b616-f6f9ee67d590', 'replace_version_id': '10416e2c-1247-43aa-9d56-924bb270c570', 'restored_version_id': 'fe80ed18-9e87-459a-9d2c-7764960a803f'}
+INFO     backend.layers.business.business:business.py:1582 {'message': 'Restoring previous dataset version', 'dataset_id': 'c8e62252-7efc-4b59-b9e6-90b719d01f47', 'replace_version_id': 'f08a93f5-3da5-4599-8aa3-49268329184c', 'restored_version_id': '1cbdfc08-fb75-4a90-ad6d-5d32c543f846'}
+INFO     backend.layers.business.business:business.py:1137 {'message': 'Deleting dataset versions', 'dataset_version_ids': ['10416e2c-1247-43aa-9d56-924bb270c570', 'f08a93f5-3da5-4599-8aa3-49268329184c']}
+INFO     backend.layers.business.business:business.py:1162 {'message': 'Deleting dataset version artifacts', 'artifacts_to_delete': []}

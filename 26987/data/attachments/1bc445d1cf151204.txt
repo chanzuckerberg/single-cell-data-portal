@@ -1,0 +1,11 @@
+ERROR    root:authentication.py:29 DEPLOYMENT_STAGE test
+ERROR    root:authentication.py:29 DEPLOYMENT_STAGE test
+ERROR    test_authentication:authentication.py:102 Unable to authorize access token.
+Traceback (most recent call last):
+  File "/single-cell-data-portal/backend/portal/api/app/v1/authentication.py", line 95, in oauth2_callback
+    token = client.authorize_access_token()
+  File "/usr/local/lib/python3.10/dist-packages/authlib/integrations/flask_client/apps.py", line 147, in authorize_access_token
+    params = self._format_state_params(state_data, params)
+  File "/usr/local/lib/python3.10/dist-packages/authlib/integrations/base_client/sync_app.py", line 265, in _format_state_params
+    raise MismatchingStateError()
+authlib.integrations.base_client.errors.MismatchingStateError: mismatching_state: CSRF Warning! State not equal in request and response.

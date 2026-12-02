@@ -1,0 +1,17 @@
+ERROR    root:authentication.py:29 DEPLOYMENT_STAGE test
+ERROR    root:authentication.py:29 DEPLOYMENT_STAGE test
+ERROR    test_authentication:authentication.py:102 Unable to authorize access token.
+Traceback (most recent call last):
+  File "/single-cell-data-portal/backend/portal/api/app/v1/authentication.py", line 95, in oauth2_callback
+    token = client.authorize_access_token()
+  File "/usr/local/lib/python3.10/dist-packages/authlib/integrations/flask_client/apps.py", line 156, in authorize_access_token
+    userinfo = self.parse_id_token(
+  File "/usr/local/lib/python3.10/dist-packages/authlib/integrations/base_client/sync_openid.py", line 71, in parse_id_token
+    token = jwt.decode(
+  File "/usr/local/lib/python3.10/dist-packages/joserfc/jwt.py", line 110, in decode
+    header, payload = _decode_jws(_value, key, algorithms, registry)
+  File "/usr/local/lib/python3.10/dist-packages/joserfc/jwt.py", line 131, in _decode_jws
+    jws_obj = deserialize_compact(value, key, algorithms, registry)
+  File "/usr/local/lib/python3.10/dist-packages/joserfc/jws.py", line 186, in deserialize_compact
+    raise BadSignatureError()
+joserfc.errors.BadSignatureError: bad_signature:

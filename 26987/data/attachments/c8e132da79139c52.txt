@@ -1,0 +1,3 @@
+INFO     backend.layers.business.business:business.py:621 {'message': 'ingesting dataset', 'collection_version_id': 64c3e230-6472-41ba-b5e3-fd8ac4f926dd, 'manifest': IngestionManifest(anndata=HttpUrl('https://www.dropbox.com/s/ow84zm4h0wkl409/test.h5ad?dl=0'), atac_fragment=None, is_pre_analysis=False), 'current_dataset_version_id': None}
+INFO     processing:process.py:109 Processing dataset version 5dbed4d7-c937-4d07-ab95-51ca9c7b006e
+INFO     processing:process_logic.py:49 Updating processing status

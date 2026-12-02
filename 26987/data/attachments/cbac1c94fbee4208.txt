@@ -1,0 +1,2 @@
+ERROR    root:authentication.py:29 DEPLOYMENT_STAGE test
+ERROR    root:authentication.py:29 DEPLOYMENT_STAGE test
