@@ -1,0 +1,2 @@
+INFO     corpora-api-test:config.py:75 {'type': 'REQUEST', 'details': {'url': '/dp/v1/datasets/4ab9250f-9ef2-41f4-ba37-9d1d67e5c582/asset/4ab9250f-9ef2-41f4-ba37-9d1d67e5c582', 'method': 'GET', 'content_length': None}}
+INFO     corpora-api-test:config.py:87 {'type': 'RESPONSE', 'details': {'status_code': 404, 'content_length': 142, 'response_time': 0.0006797313690185547}}
