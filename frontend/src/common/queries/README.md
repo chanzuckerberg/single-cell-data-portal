@@ -22,7 +22,7 @@ The benefits of this arrangement include:
    when the window refocuses, internet reconnects, etc..
 
 1. Most importantly, React Query provides a really nice developer experience
-   (also has [React Query Devtools](https://react-query.tanstack.com/devtools))
+   (also has [React Query Devtools](https://tanstack.com/query/latestdevtools))
    and reduces even more code than what Redux Toolkit has already achieved
    compared to vanilla Redux
 
